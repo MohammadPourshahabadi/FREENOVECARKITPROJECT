@@ -2,7 +2,7 @@
 
 A Raspberry Pi robot car that you can drive by hand from a desktop or web dashboard, and that can **park itself**. It looks at three parking spots with its camera, uses a small neural network to decide which spots are empty, and drives into the first free one.
 
-Built on the [Freenove 4WD Smart Car Kit for Raspberry Pi](https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi) (FNK0043): Raspberry Pi, 4 DC motors, Pi camera, ultrasonic distance sensor, infrared line sensors and servos.
+Built for the **Advanced Robotics** course at **McMaster University**, on the [Freenove 4WD Smart Car Kit for Raspberry Pi](https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi) (FNK0043): Raspberry Pi, 4 DC motors, Pi camera, ultrasonic distance sensor, infrared line sensors and servos.
 
 <!-- Add a photo or short GIF of the car parking itself here — it is the first thing visitors look at. -->
 
